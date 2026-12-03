@@ -441,4 +441,9 @@ function logGuideDiff(before,after){const clean=v=>String(v??'').replace(/\u00a0
 
 document.addEventListener('paste',e=>{if(e.target.closest&&e.target.closest('#gd')){e.preventDefault();document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'))}});
 view();
+
+const BACKUP_STORAGE_KEY = 'notreMethodDash1';
+const BACKUP_DB_NAME = 'notreMethodDash1f';
+const BACKUP_APP_ID = 'notre-methode';
+  
 </script></body></html>
